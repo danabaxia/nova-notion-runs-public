@@ -1,0 +1,28 @@
+{
+  "run_id": "run_20260301_1800_train_qwen_robust",
+  "script": "C:/Users/danab/clawd/projects/local_model_evolution/train_qwen_robust.py",
+  "cwd": "C:/Users/danab/clawd/projects/local_model_evolution",
+  "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+  "dataset": "local_textbook_v1.jsonl",
+  "output_dir": "./qwen-14b-oracle-sft/final_lora",
+  "artifacts": {
+    "adapter_model_safetensors": {
+      "path": "C:/Users/danab/clawd/projects/local_model_evolution/qwen-14b-oracle-sft/final_lora/adapter_model.safetensors",
+      "bytes": 275341720,
+      "sha256": "A4A9A9BCA4FB0F1E9E7F02D4E47816C83FD3F2087060FC4D25ECD702AB0B8B28"
+    },
+    "adapter_config_json": {
+      "path": "C:/Users/danab/clawd/projects/local_model_evolution/qwen-14b-oracle-sft/final_lora/adapter_config.json",
+      "bytes": 1107,
+      "sha256": "58C63D914419D397B62C3EECFC02039A0E2164B35C3DD035AE876B7F84606B09"
+    },
+    "train_log": {
+      "path": "C:/Users/danab/clawd/workspaces/main/projects/nova_evolution/state/training_logs/run_20260301_1800_train_qwen_robust.log"
+    }
+  },
+  "train_summary": {
+    "train_runtime_s": 407.5055,
+    "train_loss": 0.8170258345082402,
+    "epoch": 50.0
+  }
+}

@@ -1,0 +1,2 @@
+﻿# Notion Runs
+Auto-managed.
